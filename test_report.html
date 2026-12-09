@@ -1,0 +1,1747 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Network App Testing Tool</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c43b89d03a7c43dae8bb8f0f078bad1997af6b3b/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.rawgit.com/extent-framework/extent-github-cdn/7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report standard">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Test report</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">pro 9, 2026 09:15:47 dop.</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('category-view')">
+<a id="nav-category" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-tag"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-tag"></i></a>
+<ul id="tag-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" href="#">Testováníaktualizaceuživatelů</a><a class="dropdown-item" href="#">Testovánípožadavkůproodstranění</a><a class="dropdown-item" href="#">Testovánívyhledáváníuživatelů</a><a class="dropdown-item" href="#">Testovánívytvářeníuživatelů</a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test root initialization</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test root initialization</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:47</td>
+        <td>
+          <b>[Run App]</b> "java -jar build/libs/RESTAPIServer-0.0.1-SNAPSHOT.jar"
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:47</td>
+        <td>
+          <b>[Create Filter Action]</b> mode = "contains", case_sensitive = false, name = "default", text = "Started RestapiServerApplication in"
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:54</td>
+        <td>
+          <b>[Wait Until]</b> module_name = "default", time_out = 30000<br><font color="green">Action was invoked. Elapsed time: <b>6989</b> ms</font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:54</td>
+        <td>
+          <b>[Create Rest Tester]</b> request_type = "DELETE", name = "module-1", url = "http://localhost:8080/users"<br><font color="green">The module with name 'module-1' is running.</font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:55</td>
+        <td>
+          <b>[Module Send]</b> name = "module-1", message = ""<br><font color="green">Message was successfully sent by module <b>'module-1'</b>. Message content: <b></b></font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="2"
+          author=""
+          tag="Testovánívytvářeníuživatelů"
+          device="">
+          <div class="test-detail">
+            <p class="name">Test suite 'Testování vytváření uživatelů' initialization</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test suite 'Testování vytváření uživatelů' initialization</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testovánívytvářeníuživatelů</span></div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:55</td>
+        <td>
+          <b>[Create Rest Tester]</b> request_type = "POST", content_type = "application/json", name = "user-create", url = "http://localhost:8080/users"<br><font color="green">The module with name 'user-create' is running.</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="3"
+          author=""
+          tag="Testovánívyhledáváníuživatelů"
+          device="">
+          <div class="test-detail">
+            <p class="name">Test suite 'Testování vyhledávání uživatelů' initialization</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test suite 'Testování vyhledávání uživatelů' initialization</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testovánívyhledáváníuživatelů</span></div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:00</td>
+        <td>
+          <b>[Create Rest Tester]</b> request_type = "POST", content_type = "application/json", name = "search-create", url = "http://localhost:8080/users"<br><font color="green">The module with name 'search-create' is running.</font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:00</td>
+        <td>
+          <b>[Create Rest Tester]</b> request_type = "GET", name = "user-search", url = "http://localhost:8080/users/search"<br><font color="green">The module with name 'user-search' is running.</font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:00</td>
+        <td>
+          <b>[Module Send]</b> name = "search-create", message = "#body={"id": 0, "name": "SearchAlice", "email": "alice.search@examp.."<br><font color="green">Message was successfully sent by module <b>'search-create'</b>. Message content: <b>#body={"id": 0, "name": "SearchAlice", "email": "alice.search@example.com", "phoneNumber": "+420700111222"}</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:00</td>
+        <td>
+          <b>[Json Get]</b> from_var = "search-create-last-msg", to_var = "var-search-alice-id", param_name = "id"<br><font color="green">The following json content has been stored in a variable named <b>[var-search-alice-id]</b>: <b>'2'</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:01</td>
+        <td>
+          <b>[Module Send]</b> name = "search-create", message = "#body={"id": 0, "name": "SearchBob", "email": "bob.search@example.c.."<br><font color="green">Message was successfully sent by module <b>'search-create'</b>. Message content: <b>#body={"id": 0, "name": "SearchBob", "email": "bob.search@example.com", "phoneNumber": "+420700333444"}</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:01</td>
+        <td>
+          <b>[Json Get]</b> from_var = "search-create-last-msg", to_var = "var-search-bob-id", param_name = "id"<br><font color="green">The following json content has been stored in a variable named <b>[var-search-bob-id]</b>: <b>'3'</b></font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="4"
+          author=""
+          tag="Testováníaktualizaceuživatelů"
+          device="">
+          <div class="test-detail">
+            <p class="name">Test suite 'Testování aktualizace uživatelů' initialization</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test suite 'Testování aktualizace uživatelů' initialization</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testováníaktualizaceuživatelů</span></div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:11</td>
+        <td>
+          <b>[Create Rest Tester]</b> request_type = "GET", name = "user-all", url = "http://localhost:8080/users"<br><font color="green">The module with name 'user-all' is running.</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="5"
+          author=""
+          tag="Testovánípožadavkůproodstranění"
+          device="">
+          <div class="test-detail">
+            <p class="name">Test suite 'Testování požadavků pro odstranění' initialization</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test suite 'Testování požadavků pro odstranění' initialization</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testovánípožadavkůproodstranění</span></div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:20</td>
+        <td>
+          <b>[Create Rest Tester]</b> request_type = "DELETE", name = "user-delete-all", url = "http://localhost:8080/users"<br><font color="green">The module with name 'user-delete-all' is running.</font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:20</td>
+        <td>
+          <b>[Create Rest Tester]</b> request_type = "GET", name = "user-all", url = "http://localhost:8080/users"<br><font color="green">The module with name 'user-all' is running.</font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:20</td>
+        <td>
+          <b>[Create Rest Tester]</b> request_type = "POST", name = "user-create", url = "http://localhost:8080/users"<br><font color="green">The module with name 'user-create' is running.</font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:20</td>
+        <td>
+          <b>[Module Send]</b> name = "user-create", message = "#body={"id": 0, "name": "TestUser1", "email": "test1@email.com", "p.."<br><font color="green">Message was successfully sent by module <b>'user-create'</b>. Message content: <b>#body={"id": 0, "name": "TestUser1", "email": "test1@email.com", "phoneNumber": "+420777666555"}</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:21</td>
+        <td>
+          <b>[Module Send]</b> name = "user-create", message = "#body={"id": 0, "name": "TestUser2", "email": "test2@email.com", "p.."<br><font color="green">Message was successfully sent by module <b>'user-create'</b>. Message content: <b>#body={"id": 0, "name": "TestUser2", "email": "test2@email.com", "phoneNumber": "+420777666555"}</b></font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="6"
+          author=""
+          tag="Testovánívytvářeníuživatelů"
+          device="">
+          <div class="test-detail">
+            <p class="name">Test vytvoření uživatele</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:006</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test vytvoření uživatele</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:006</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testovánívytvářeníuživatelů</span></div>
+<div class="m-t-10 m-l-5">V tomto testovacím případě bude odeslan požadavek na vytvoření jednoho uživatele. Naslědně v dalším požadavku bude ověřeno, zda tento uživatel byl opravu vytvořen.</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:56</td>
+        <td>
+          <b>[Module Send]</b> name = "user-create", message = "#body={"id": 0, "name": "User1", "email": "test@email.com", "phoneN.."<br><font color="green">Message was successfully sent by module <b>'user-create'</b>. Message content: <b>#body={"id": 0, "name": "User1", "email": "test@email.com", "phoneNumber": "+420666555444"}</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:56</td>
+        <td>
+          <b>[Json Get]</b> from_var = "user-create-last-msg", to_var = "var-id", param_name = "id"<br><font color="green">The following json content has been stored in a variable named <b>[var-id]</b>: <b>'1'</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:56</td>
+        <td>
+          <b>[Create Rest Tester]</b> request_type = "GET", name = "user-get-created", url = "http://localhost:8080/users/$var-id"<br><font color="green">The module with name 'user-get-created' is running.</font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:57</td>
+        <td>
+          <b>[Module Send]</b> name = "user-get-created", message = ""<br><font color="green">Message was successfully sent by module <b>'user-get-created'</b>. Message content: <b></b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:57</td>
+        <td>
+          <b>[Assert Json]</b> expected = "{"id": $var-id, "name": "User1", "email": "test@email.com", "phoneN..", exact_mode = false, var_name = "user-get-created-last-msg"<br><font color="green">Assertion succeeded. <b>True</b> was expected as the result. Condition: (Expected JSON <b>'{"id": 1, "name": "User1", "email": "test@email.com", "phoneNumber": "+420666555444"}'</b> must be same as the JSON in the variable <b>'{"id":1,"name":"User1","email":"test@email.com","phoneNumber":"+420666555444"}'</b>)</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="7"
+          author=""
+          tag="Testovánívytvářeníuživatelů"
+          device="">
+          <div class="test-detail">
+            <p class="name">Test vytvoření uživatele s neplatným emailem</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test vytvoření uživatele s neplatným emailem</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testovánívytvářeníuživatelů</span></div>
+<div class="m-t-10 m-l-5">Bude testováno, zda uživatel s neplatným emailem nebude vytvořen.</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:58</td>
+        <td>
+          <b>[Module Send]</b> name = "user-create", message = "#body={"id": 0, "name": "User1", "email": "testemail.com", "phoneNu.."<br><font color="green">Message was successfully sent by module <b>'user-create'</b>. Message content: <b>#body={"id": 0, "name": "User1", "email": "testemail.com", "phoneNumber": "+420666555444"}</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:58</td>
+        <td>
+          <b>[Assert String]</b> mode = "contains", expected = "ERROR: 400", case_sensitive = false, var_name = "user-create-last-msg"<br><font color="green">Assertion succeeded. <b>True</b> was expected as the result. Condition: (Value of variable <b>'ERROR: 400'</b> must contains expected text <b>'ERROR: 400'</b>)</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="8"
+          author=""
+          tag="Testovánívytvářeníuživatelů"
+          device="">
+          <div class="test-detail">
+            <p class="name">Test vytvoření uživatele s neplatným telefonem</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test vytvoření uživatele s neplatným telefonem</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testovánívytvářeníuživatelů</span></div>
+<div class="m-t-10 m-l-5">Bude testováno, zda uživatel s neplatným telefonním číslem nebude vytvořen.</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:58</td>
+        <td>
+          <b>[Module Send]</b> name = "user-create", message = "#body={"id": 0, "name": "User1", "email": "test@email.com", "phoneN.."<br><font color="green">Message was successfully sent by module <b>'user-create'</b>. Message content: <b>#body={"id": 0, "name": "User1", "email": "test@email.com", "phoneNumber": "+44434invalid"}</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:58</td>
+        <td>
+          <b>[Assert String]</b> mode = "contains", expected = "ERROR: 400", case_sensitive = false, var_name = "user-create-last-msg"<br><font color="green">Assertion succeeded. <b>True</b> was expected as the result. Condition: (Value of variable <b>'ERROR: 400'</b> must contains expected text <b>'ERROR: 400'</b>)</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="9"
+          author=""
+          tag="Testovánívytvářeníuživatelů"
+          device="">
+          <div class="test-detail">
+            <p class="name">Test vytvoření uživatele s prázdným jménem</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test vytvoření uživatele s prázdným jménem</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testovánívytvářeníuživatelů</span></div>
+<div class="m-t-10 m-l-5">Ověří, že uživatel bez jména nebude vytvořen.</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:59</td>
+        <td>
+          <b>[Module Send]</b> name = "user-create", message = "#body={"id": 0, "name": "", "email": "test@email.com", "phoneNumber.."<br><font color="green">Message was successfully sent by module <b>'user-create'</b>. Message content: <b>#body={"id": 0, "name": "", "email": "test@email.com", "phoneNumber": "+420666555444"}</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:59</td>
+        <td>
+          <b>[Assert String]</b> mode = "contains", expected = "ERROR: 400", case_sensitive = false, var_name = "user-create-last-msg"<br><font color="green">Assertion succeeded. <b>True</b> was expected as the result. Condition: (Value of variable <b>'ERROR: 400'</b> must contains expected text <b>'ERROR: 400'</b>)</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="10"
+          author=""
+          tag="Testovánívyhledáváníuživatelů"
+          device="">
+          <div class="test-detail">
+            <p class="name">Vyhledávání bez filtrů vrátí všechny uživatele</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Vyhledávání bez filtrů vrátí všechny uživatele</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testovánívyhledáváníuživatelů</span></div>
+<div class="m-t-10 m-l-5">Ověří, že endpoint bez filtrů vrátí všechny uložené uživatele.</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:02</td>
+        <td>
+          <b>[Module Send]</b> name = "user-search", message = ""<br><font color="green">Message was successfully sent by module <b>'user-search'</b>. Message content: <b></b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:02</td>
+        <td>
+          <b>[Assert String]</b> mode = "contains", expected = "SearchAlice", case_sensitive = false, var_name = "user-search-last-msg"<br><font color="green">Assertion succeeded. <b>True</b> was expected as the result. Condition: (Value of variable <b>'[{"id":1,"name":"User1","email":"test@email.com","phoneNumber":"+420666555444"},{"id":2,"name":"SearchAlice","email":"alice.search@example.com","phoneNumber":"+420700111222"},{"id":3,"name":"SearchBob","email":"bob.search@example.com","phoneNumber":"+420700333444"}]'</b> must contains expected text <b>'SearchAlice'</b>)</font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:02</td>
+        <td>
+          <b>[Assert String]</b> mode = "contains", expected = "SearchBob", case_sensitive = false, var_name = "user-search-last-msg"<br><font color="green">Assertion succeeded. <b>True</b> was expected as the result. Condition: (Value of variable <b>'[{"id":1,"name":"User1","email":"test@email.com","phoneNumber":"+420666555444"},{"id":2,"name":"SearchAlice","email":"alice.search@example.com","phoneNumber":"+420700111222"},{"id":3,"name":"SearchBob","email":"bob.search@example.com","phoneNumber":"+420700333444"}]'</b> must contains expected text <b>'SearchBob'</b>)</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="11"
+          author=""
+          tag="Testovánívyhledáváníuživatelů"
+          device="">
+          <div class="test-detail">
+            <p class="name">Filtrování podle jména</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Filtrování podle jména</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testovánívyhledáváníuživatelů</span></div>
+<div class="m-t-10 m-l-5">Ověří filtrování uživatelů podle části jména.</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:03</td>
+        <td>
+          <b>[Module Send]</b> name = "user-search", message = "name=alice"<br><font color="green">Message was successfully sent by module <b>'user-search'</b>. Message content: <b>name=alice</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:03</td>
+        <td>
+          <b>[Assert Json]</b> expected = "[{"id": $var-search-alice-id, "name": "SearchAlice", "email": "alic..", exact_mode = false, var_name = "user-search-last-msg"<br><font color="green">Assertion succeeded. <b>True</b> was expected as the result. Condition: (Expected JSON <b>'[{"id": 2, "name": "SearchAlice", "email": "alice.search@example.com", "phoneNumber": "+420700111222"}]'</b> must be same as the JSON in the variable <b>'[{"id":2,"name":"SearchAlice","email":"alice.search@example.com","phoneNumber":"+420700111222"}]'</b>)</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="12"
+          author=""
+          tag="Testovánívyhledáváníuživatelů"
+          device="">
+          <div class="test-detail">
+            <p class="name">Filtrování podle emailu</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Filtrování podle emailu</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testovánívyhledáváníuživatelů</span></div>
+<div class="m-t-10 m-l-5">Ověří filtrování uživatelů podle emailové adresy.</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:05</td>
+        <td>
+          <b>[Module Send]</b> name = "user-search", message = "email=BOB.SEARCH"<br><font color="green">Message was successfully sent by module <b>'user-search'</b>. Message content: <b>email=BOB.SEARCH</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:05</td>
+        <td>
+          <b>[Assert Json]</b> expected = "[{"id": $var-search-bob-id, "name": "SearchBob", "email": "bob.sear..", exact_mode = false, var_name = "user-search-last-msg"<br><font color="green">Assertion succeeded. <b>True</b> was expected as the result. Condition: (Expected JSON <b>'[{"id": 3, "name": "SearchBob", "email": "bob.search@example.com", "phoneNumber": "+420700333444"}]'</b> must be same as the JSON in the variable <b>'[{"id":3,"name":"SearchBob","email":"bob.search@example.com","phoneNumber":"+420700333444"}]'</b>)</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="13"
+          author=""
+          tag="Testovánívyhledáváníuživatelů"
+          device="">
+          <div class="test-detail">
+            <p class="name">Filtrování podle telefonního čísla</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Filtrování podle telefonního čísla</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testovánívyhledáváníuživatelů</span></div>
+<div class="m-t-10 m-l-5">Ověří filtrování uživatelů podle telefonního čísla.</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:06</td>
+        <td>
+          <b>[Module Send]</b> name = "user-search", message = "phoneNumber=111222"<br><font color="green">Message was successfully sent by module <b>'user-search'</b>. Message content: <b>phoneNumber=111222</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:06</td>
+        <td>
+          <b>[Assert Json]</b> expected = "[{"id": $var-search-alice-id, "name": "SearchAlice", "email": "alic..", exact_mode = false, var_name = "user-search-last-msg"<br><font color="green">Assertion succeeded. <b>True</b> was expected as the result. Condition: (Expected JSON <b>'[{"id": 2, "name": "SearchAlice", "email": "alice.search@example.com", "phoneNumber": "+420700111222"}]'</b> must be same as the JSON in the variable <b>'[{"id":2,"name":"SearchAlice","email":"alice.search@example.com","phoneNumber":"+420700111222"}]'</b>)</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="14"
+          author=""
+          tag="Testovánívyhledáváníuživatelů"
+          device="">
+          <div class="test-detail">
+            <p class="name">Kombinace vyhledávacích filtrů</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Kombinace vyhledávacích filtrů</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testovánívyhledáváníuživatelů</span></div>
+<div class="m-t-10 m-l-5">Ověří, že lze kombinovat více vyhledávacích filtrů.</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:08</td>
+        <td>
+          <b>[Module Send]</b> name = "user-search", message = "name=SearchBob;email=bob.search@example.com;phoneNumber=%2B42070033.."<br><font color="green">Message was successfully sent by module <b>'user-search'</b>. Message content: <b>name=SearchBob;email=bob.search@example.com;phoneNumber=%2B420700333444</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:08</td>
+        <td>
+          <b>[Assert Json]</b> expected = "[{"id": $var-search-bob-id, "name": "SearchBob", "email": "bob.sear..", exact_mode = false, var_name = "user-search-last-msg"<br><font color="green">Assertion succeeded. <b>True</b> was expected as the result. Condition: (Expected JSON <b>'[{"id": 3, "name": "SearchBob", "email": "bob.search@example.com", "phoneNumber": "+420700333444"}]'</b> must be same as the JSON in the variable <b>'[{"id":3,"name":"SearchBob","email":"bob.search@example.com","phoneNumber":"+420700333444"}]'</b>)</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="15"
+          author=""
+          tag="Testovánívyhledáváníuživatelů"
+          device="">
+          <div class="test-detail">
+            <p class="name">Vyhledávání bez výsledků</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Vyhledávání bez výsledků</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=15</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testovánívyhledáváníuživatelů</span></div>
+<div class="m-t-10 m-l-5">Ověří, že vyhledávání bez shody vrátí prázdný seznam.</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:10</td>
+        <td>
+          <b>[Module Send]</b> name = "user-search", message = "name=missing-user"<br><font color="green">Message was successfully sent by module <b>'user-search'</b>. Message content: <b>name=missing-user</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:10</td>
+        <td>
+          <b>[Assert String]</b> mode = "contains", expected = "[]", var_name = "user-search-last-msg"<br><font color="green">Assertion succeeded. <b>True</b> was expected as the result. Condition: (Value of variable <b>'[]'</b> must contains expected text <b>'[]'</b>)</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="16"
+          author=""
+          tag="Testováníaktualizaceuživatelů"
+          device="">
+          <div class="test-detail">
+            <p class="name">Test aktualizace uživatele</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test aktualizace uživatele</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=16</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testováníaktualizaceuživatelů</span></div>
+<div class="m-t-10 m-l-5">V tomto testovacím případě bude odeslán požadavek na úpravu jednoho uživatele uživatele. Naslědně v další požadavku bude ověřeno, zda tento uživatel byl opravdu upraven.</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:11</td>
+        <td>
+          <b>[Module Send]</b> name = "user-all", message = ""<br><font color="green">Message was successfully sent by module <b>'user-all'</b>. Message content: <b></b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:11</td>
+        <td>
+          <b>[Json Get]</b> from_var = "user-all-last-msg", to_var = "var-user", param_name = "0"<br><font color="green">The following json content has been stored in a variable named <b>[var-user]</b>: <b>'{"id":1,"name":"User1","email":"test@email.com","phoneNumber":"+420666555444"}'</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:11</td>
+        <td>
+          <b>[Json Get]</b> from_var = "var-user", to_var = "var-id", param_name = "id"<br><font color="green">The following json content has been stored in a variable named <b>[var-id]</b>: <b>'1'</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:11</td>
+        <td>
+          <b>[Create Rest Tester]</b> request_type = "PUT", content_type = "application/json", name = "user-edit-success", url = "http://localhost:8080/users/$var-id"<br><font color="green">The module with name 'user-edit-success' is running.</font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:13</td>
+        <td>
+          <b>[Module Send]</b> name = "user-edit-success", message = "#body={"id": 0, "name": "updated", "email": "updated@email.com", "p.."<br><font color="green">Message was successfully sent by module <b>'user-edit-success'</b>. Message content: <b>#body={"id": 0, "name": "updated", "email": "updated@email.com", "phoneNumber": "+420777666444"}</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:13</td>
+        <td>
+          <b>[Create Rest Tester]</b> request_type = "GET", name = "user-get-updated", url = "http://localhost:8080/users/$var-id"<br><font color="green">The module with name 'user-get-updated' is running.</font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:14</td>
+        <td>
+          <b>[Module Send]</b> name = "user-get-updated", message = ""<br><font color="green">Message was successfully sent by module <b>'user-get-updated'</b>. Message content: <b></b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:14</td>
+        <td>
+          <b>[Assert Json]</b> expected = "{"id": $var-id, "name": "updated", "email": "updated@email.com", "p..", exact_mode = false, var_name = "user-get-updated-last-msg"<br><font color="green">Assertion succeeded. <b>True</b> was expected as the result. Condition: (Expected JSON <b>'{"id": 1, "name": "updated", "email": "updated@email.com", "phoneNumber": "+420777666444"}'</b> must be same as the JSON in the variable <b>'{"id":1,"name":"updated","email":"updated@email.com","phoneNumber":"+420777666444"}'</b>)</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="17"
+          author=""
+          tag="Testováníaktualizaceuživatelů"
+          device="">
+          <div class="test-detail">
+            <p class="name">Test aktualizace uživatele s neplatnými údaji 1</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test aktualizace uživatele s neplatnými údaji 1</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=17</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testováníaktualizaceuživatelů</span></div>
+<div class="m-t-10 m-l-5">V tomto testovacím případě bude odeslán požadavek na úpravu jednoho uživatele s neplatnými údaji. Předpokládá se, že tato úprava nebude umožněna.</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:15</td>
+        <td>
+          <b>[Module Send]</b> name = "user-all", message = ""<br><font color="green">Message was successfully sent by module <b>'user-all'</b>. Message content: <b></b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:15</td>
+        <td>
+          <b>[Json Get]</b> from_var = "user-all-last-msg", to_var = "var-user", param_name = "0"<br><font color="green">The following json content has been stored in a variable named <b>[var-user]</b>: <b>'{"id":1,"name":"updated","email":"updated@email.com","phoneNumber":"+420777666444"}'</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:15</td>
+        <td>
+          <b>[Json Get]</b> from_var = "var-user", to_var = "var-id", param_name = "id"<br><font color="green">The following json content has been stored in a variable named <b>[var-id]</b>: <b>'1'</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:15</td>
+        <td>
+          <b>[Create Rest Tester]</b> request_type = "PUT", content_type = "application/json", name = "user-edit-invalid-email", url = "http://localhost:8080/users/$var-id"<br><font color="green">The module with name 'user-edit-invalid-email' is running.</font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:16</td>
+        <td>
+          <b>[Module Send]</b> name = "user-edit-invalid-email", message = "#body={"id": 0, "name": "updated", "email": "updated-email.cz", "ph.."<br><font color="green">Message was successfully sent by module <b>'user-edit-invalid-email'</b>. Message content: <b>#body={"id": 0, "name": "updated", "email": "updated-email.cz", "phoneNumber": "+420777666444"}</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:16</td>
+        <td>
+          <b>[Assert String]</b> mode = "contains", expected = "ERROR: 400", case_sensitive = false, var_name = "user-edit-invalid-email-last-msg"<br><font color="green">Assertion succeeded. <b>True</b> was expected as the result. Condition: (Value of variable <b>'ERROR: 400'</b> must contains expected text <b>'ERROR: 400'</b>)</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="18"
+          author=""
+          tag="Testováníaktualizaceuživatelů"
+          device="">
+          <div class="test-detail">
+            <p class="name">Test aktualizace uživatele s neplatnými údaji 2</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test aktualizace uživatele s neplatnými údaji 2</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=18</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testováníaktualizaceuživatelů</span></div>
+<div class="m-t-10 m-l-5">V tomto testovacím případě bude odeslán požadavek na úpravu jednoho uživatele s neplatnými údaji.</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:18</td>
+        <td>
+          <b>[Module Send]</b> name = "user-all", message = ""<br><font color="green">Message was successfully sent by module <b>'user-all'</b>. Message content: <b></b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:18</td>
+        <td>
+          <b>[Json Get]</b> from_var = "user-all-last-msg", to_var = "var-user", param_name = "0"<br><font color="green">The following json content has been stored in a variable named <b>[var-user]</b>: <b>'{"id":1,"name":"updated","email":"updated@email.com","phoneNumber":"+420777666444"}'</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:18</td>
+        <td>
+          <b>[Json Get]</b> from_var = "var-user", to_var = "var-id", param_name = "id"<br><font color="green">The following json content has been stored in a variable named <b>[var-id]</b>: <b>'1'</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:18</td>
+        <td>
+          <b>[Create Rest Tester]</b> request_type = "PUT", content_type = "application/json", name = "user-edit-invalid-name", url = "http://localhost:8080/users/$var-id"<br><font color="green">The module with name 'user-edit-invalid-name' is running.</font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:19</td>
+        <td>
+          <b>[Module Send]</b> name = "user-edit-invalid-name", message = "#body={"id": 0, "name": "", "email": "updated@email.cz", "phoneNumb.."<br><font color="green">Message was successfully sent by module <b>'user-edit-invalid-name'</b>. Message content: <b>#body={"id": 0, "name": "", "email": "updated@email.cz", "phoneNumber": "+420777666444"}</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:19</td>
+        <td>
+          <b>[Assert String]</b> mode = "contains", expected = "ERROR: 400", case_sensitive = false, var_name = "user-edit-invalid-name-last-msg"<br><font color="green">Assertion succeeded. <b>True</b> was expected as the result. Condition: (Value of variable <b>'ERROR: 400'</b> must contains expected text <b>'ERROR: 400'</b>)</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="19"
+          author=""
+          tag="Testovánípožadavkůproodstranění"
+          device="">
+          <div class="test-detail">
+            <p class="name">Test odstranění jednoho uživatele</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test odstranění jednoho uživatele</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=19</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testovánípožadavkůproodstranění</span></div>
+<div class="m-t-10 m-l-5">Bude testováno, zda je možné odstranit jednoho uživatele.</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:22</td>
+        <td>
+          <b>[Module Send]</b> name = "user-all", message = ""<br><font color="green">Message was successfully sent by module <b>'user-all'</b>. Message content: <b></b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:22</td>
+        <td>
+          <b>[Json Get]</b> from_var = "user-all-last-msg", to_var = "var-user", param_name = "0"<br><font color="green">The following json content has been stored in a variable named <b>[var-user]</b>: <b>'{"id":1,"name":"updated","email":"updated@email.com","phoneNumber":"+420777666444"}'</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:22</td>
+        <td>
+          <b>[Json Get]</b> from_var = "var-user", to_var = "var-id", param_name = "id"<br><font color="green">The following json content has been stored in a variable named <b>[var-id]</b>: <b>'1'</b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:22</td>
+        <td>
+          <b>[Create Rest Tester]</b> request_type = "DELETE", name = "user-delete-one", url = "http://localhost:8080/users/$var-id"<br><font color="green">The module with name 'user-delete-one' is running.</font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:23</td>
+        <td>
+          <b>[Module Send]</b> name = "user-delete-one", message = ""<br><font color="green">Message was successfully sent by module <b>'user-delete-one'</b>. Message content: <b></b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:23</td>
+        <td>
+          <b>[Create Rest Tester]</b> request_type = "GET", name = "user-get-deleted", url = "http://localhost:8080/users/$var-id"<br><font color="green">The module with name 'user-get-deleted' is running.</font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:24</td>
+        <td>
+          <b>[Module Send]</b> name = "user-get-deleted", message = ""<br><font color="green">Message was successfully sent by module <b>'user-get-deleted'</b>. Message content: <b></b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:24</td>
+        <td>
+          <b>[Assert String]</b> mode = "contains", expected = "ERROR: 404", case_sensitive = false, var_name = "user-get-deleted-last-msg"<br><font color="green">Assertion succeeded. <b>True</b> was expected as the result. Condition: (Value of variable <b>'ERROR: 404'</b> must contains expected text <b>'ERROR: 404'</b>)</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="20"
+          author=""
+          tag="Testovánípožadavkůproodstranění"
+          device="">
+          <div class="test-detail">
+            <p class="name">Test odstranění všech uživatelů</p>
+            <p class="text-sm">
+              <span>09:15:47 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test odstranění všech uživatelů</h5>
+<span class='badge badge-success'>12.09.2026 09:15:47</span>
+<span class='badge badge-danger'>12.09.2026 09:15:47</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=20</span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Testovánípožadavkůproodstranění</span></div>
+<div class="m-t-10 m-l-5">Bude testováno, zda je možné odstranit všechny uživatele v databázi.</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:25</td>
+        <td>
+          <b>[Module Send]</b> name = "user-delete-all", message = ""<br><font color="green">Message was successfully sent by module <b>'user-delete-all'</b>. Message content: <b></b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:26</td>
+        <td>
+          <b>[Module Send]</b> name = "user-all", message = ""<br><font color="green">Message was successfully sent by module <b>'user-all'</b>. Message content: <b></b></font>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:26</td>
+        <td>
+          <b>[Assert String]</b> mode = "contains", expected = "[]", var_name = "user-all-last-msg"<br><font color="green">Assertion succeeded. <b>True</b> was expected as the result. Condition: (Value of variable <b>'[]'</b> must contains expected text <b>'[]'</b>)</font>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="21"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Result score</p>
+            <p class="text-sm">
+              <span>09:16:27 dop.</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Result score</h5>
+<span class='badge badge-success'>12.09.2026 09:16:27</span>
+<span class='badge badge-danger'>12.09.2026 09:16:27</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=21</span>
+</div>
+<div class="m-t-10 m-l-5">This is not a test case. This is an informative page containing the final score of the tested application.</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:27</td>
+        <td>
+          Tested application for test suite 'Testování aktualizace uživatelů' get 1,80 / 1,80 points
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:27</td>
+        <td>
+          Tested application for test suite 'Testování vyhledávání uživatelů' get 3,60 / 3,60 points
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:27</td>
+        <td>
+          Tested application for test suite 'Testování požadavků pro odstranění' get 1,20 / 1,20 points
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:16:27</td>
+        <td>
+          Tested application for test suite 'Testování vytváření uživatelů' get 2,40 / 2,40 points
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:16:27</td>
+        <td>
+          TOTAL SCORE: 9,00 / 9,00 points
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view category-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Category</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">4</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>4</span>
+</span>
+<p class="name">Testováníaktualizaceuživatelů</p>
+<p class="duration text-sm">4 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>Testováníaktualizaceuživatelů</h4>
+<span status="pass" class='badge log pass-bg'>4 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>Test suite 'Testování aktualizace uživatelů' initialization</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='16' id='16'>Test aktualizace uživatele</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='17' id='17'>Test aktualizace uživatele s neplatnými údaji 1</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='18' id='18'>Test aktualizace uživatele s neplatnými údaji 2</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>3</span>
+</span>
+<p class="name">Testovánípožadavkůproodstranění</p>
+<p class="duration text-sm">3 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>Testovánípožadavkůproodstranění</h4>
+<span status="pass" class='badge log pass-bg'>3 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>Test suite 'Testování požadavků pro odstranění' initialization</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='19' id='19'>Test odstranění jednoho uživatele</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='20' id='20'>Test odstranění všech uživatelů</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>7</span>
+</span>
+<p class="name">Testovánívyhledáváníuživatelů</p>
+<p class="duration text-sm">7 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>Testovánívyhledáváníuživatelů</h4>
+<span status="pass" class='badge log pass-bg'>7 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>Test suite 'Testování vyhledávání uživatelů' initialization</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='10' id='10'>Vyhledávání bez filtrů vrátí všechny uživatele</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='11' id='11'>Filtrování podle jména</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='12' id='12'>Filtrování podle emailu</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='13' id='13'>Filtrování podle telefonního čísla</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='14' id='14'>Kombinace vyhledávacích filtrů</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='15' id='15'>Vyhledávání bez výsledků</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>5</span>
+</span>
+<p class="name">Testovánívytvářeníuživatelů</p>
+<p class="duration text-sm">5 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>Testovánívytvářeníuživatelů</h4>
+<span status="pass" class='badge log pass-bg'>5 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>Test suite 'Testování vytváření uživatelů' initialization</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>Test vytvoření uživatele</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='7' id='7'>Test vytvoření uživatele s neplatným emailem</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='8' id='8'>Test vytvoření uživatele s neplatným telefonem</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>09:15:47 dop.</td>
+<td>
+<a href="#" class="linked" test-id='9' id='9'>Test vytvoření uživatele s prázdným jménem</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>pro 9, 2026 09:15:47 dop.</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>pro 9, 2026 09:16:27 dop.</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>21</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>0</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'>
+<b>21</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='0%'><b>0</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='98%'><b>77</b> events passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> events failed,
+<b data-tooltip='%'>1</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"Test root initialization":0,"Test suite 'Testování vytváření uživatelů' initialization":0,"Test suite 'Testování vyhledávání uživatelů' initialization":0,"Test suite 'Testování aktualizace uživatelů' initialization":0,"Test suite 'Testování požadavků pro odstranění' initialization":0,"Test vytvoření uživatele":0.006,"Test vytvoření uživatele s neplatným emailem":0,"Test vytvoření uživatele s neplatným telefonem":0,"Test vytvoření uživatele s prázdným jménem":0,"Vyhledávání bez filtrů vrátí všechny uživatele":0,"Filtrování podle jména":0,"Filtrování podle emailu":0,"Filtrování podle telefonního čísla":0,"Kombinace vyhledávacích filtrů":0,"Vyhledávání bez výsledků":0,"Test aktualizace uživatele":0,"Test aktualizace uživatele s neplatnými údaji 1":0,"Test aktualizace uživatele s neplatnými údaji 2":0,"Test odstranění jednoho uživatele":0,"Test odstranění všech uživatelů":0,"Result score":0
+};
+</script>
+<div class="row">
+<div class="col-md-4 category-container">
+<div class="card">
+<div class="card-header"><p>Tags</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Others</th><th>Passed %</th></tr></thead><tbody>
+<tr>
+<td>Testováníaktualizaceuživatelů</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>Testovánípožadavkůproodstranění</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>Testovánívyhledáváníuživatelů</td>
+<td>7</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>Testovánívytvářeníuživatelů</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 21,
+failParent: 0,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 77,
+failEvents: 0,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 1
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@14e9bb345ef7e2ed3a102f271d84e9f0267c88e7/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

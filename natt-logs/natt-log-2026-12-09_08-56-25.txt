@@ -1,0 +1,415 @@
+[08:56:25][PluginLoader][WARNING] Plugins directory not found.
+[08:56:25][ProcessManager][WARNING] Failed to read PIDs: pid-list.txt (Syst�m nem��e nal�zt uveden� soubor)
+[08:56:25][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/restful-api-server-config/-/raw/main/test-config-6.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[08:56:25][NATTCore][INFO] Working directory path: G:\site\hotovo\restful-api-server-reseni\restful-api-server-main
+[08:56:25][NATTCore][INFO] Start loading of the configuration file ...
+[08:56:26][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/restful-api-server-config/-/raw/main/test-config-6.yaml?ref_type=heads)
+[08:56:26][NATTCore][INFO] Configuration loading done
+[08:56:26][NATTCore][INFO] Start building test structure according to the configuration ...
+[08:56:26][NATTCore][INFO] Test structure ...
+[08:56:26][NATTCore][INFO] Test structure building done
+[08:56:26][NATTCore][INFO] Start test executing ...
+[08:56:26][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[08:56:26][NATTCore][INFO] Starts execution on the root keyword  ...
+[08:56:26][MessageBuffer][INFO] Message buffer created for module with name: default
+[08:56:26][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar build/libs/RESTAPIServer-0.0.1-SNAPSHOT.jar
+[08:56:26][ProcessManager][INFO] New PID (25236) added to file
+[08:56:26][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 30000 ms
+[08:56:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[08:56:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '  .   ____          _            __ _ _'
+[08:56:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \'
+[08:56:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \'
+[08:56:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' \\/  ___)| |_)| | | | | || (_| |  ) ) ) )'
+[08:56:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '  '  |____| .__|_| |_|_| |_\__, | / / / /'
+[08:56:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' =========|_|==============|___/=/_/_/_/'
+[08:56:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' :: Spring Boot ::                (v3.2.4)'
+[08:56:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[08:56:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:27.646+01:00  INFO 25236 --- [RESTAPIServer] [           main] u.f.R.RestapiServerApplication           : Starting RestapiServerApplication v0.0.1-SNAPSHOT using Java 17.0.21.1 with PID 25236 (G:\site\hotovo\restful-api-server-reseni\restful-api-server-main\build\libs\RESTAPIServer-0.0.1-SNAPSHOT.jar started by Daniel Hlavi�ka in G:\site\hotovo\restful-api-server-reseni\restful-api-server-main)'
+[08:56:27][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:27.655+01:00  INFO 25236 --- [RESTAPIServer] [           main] u.f.R.RestapiServerApplication           : No active profile set, falling back to 1 default profile: "default"'
+[08:56:28][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:28.489+01:00  INFO 25236 --- [RESTAPIServer] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.'
+[08:56:28][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:28.555+01:00  INFO 25236 --- [RESTAPIServer] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 56 ms. Found 1 JPA repository interface.'
+[08:56:29][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:29.279+01:00  INFO 25236 --- [RESTAPIServer] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)'
+[08:56:29][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:29.289+01:00  INFO 25236 --- [RESTAPIServer] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]'
+[08:56:29][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:29.289+01:00  INFO 25236 --- [RESTAPIServer] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]'
+[08:56:29][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:29.344+01:00  INFO 25236 --- [RESTAPIServer] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext'
+[08:56:29][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:29.344+01:00  INFO 25236 --- [RESTAPIServer] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1602 ms'
+[08:56:29][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:29.560+01:00  INFO 25236 --- [RESTAPIServer] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]'
+[08:56:29][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:29.638+01:00  INFO 25236 --- [RESTAPIServer] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final'
+[08:56:29][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:29.675+01:00  INFO 25236 --- [RESTAPIServer] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled'
+[08:56:29][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:29.941+01:00  INFO 25236 --- [RESTAPIServer] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer'
+[08:56:29][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:29.975+01:00  INFO 25236 --- [RESTAPIServer] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:31.102+01:00 ERROR 25236 --- [RESTAPIServer] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Exception during pool initialization.'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:138) ~[HikariCP-5.0.1.jar!/:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:359) ~[HikariCP-5.0.1.jar!/:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:201) ~[HikariCP-5.0.1.jar!/:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:470) ~[HikariCP-5.0.1.jar!/:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:561) ~[HikariCP-5.0.1.jar!/:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:100) ~[HikariCP-5.0.1.jar!/:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:112) ~[HikariCP-5.0.1.jar!/:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:428) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:61) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:276) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:107) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:68) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:130) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:263) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:238) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:215) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.model.relational.Database.<init>(Database.java:45) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:223) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:191) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:170) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1432) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1503) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75) ~[spring-orm-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390) ~[spring-orm-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409) ~[spring-orm-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396) ~[spring-orm-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366) ~[spring-orm-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1833) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1782) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:326) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:324) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.getBean(AbstractApplicationContext.java:1234) ~[spring-context-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:952) ~[spring-context-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:624) ~[spring-context-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at utb.fai.RESTAPIServer.RestapiServerApplication.main(RestapiServerApplication.java:10) ~[!/:0.0.1-SNAPSHOT]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:91) ~[RESTAPIServer-0.0.1-SNAPSHOT.jar:0.0.1-SNAPSHOT]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:53) ~[RESTAPIServer-0.0.1-SNAPSHOT.jar:0.0.1-SNAPSHOT]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.JarLauncher.main(JarLauncher.java:58) ~[RESTAPIServer-0.0.1-SNAPSHOT.jar:0.0.1-SNAPSHOT]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:88) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.mysql.cj.NativeSession.connect(NativeSession.java:120) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:935) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:805) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	... 56 common frames omitted'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Caused by: java.net.ConnectException: Connection refused: getsockopt'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:547) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/java.net.Socket.connect(Socket.java:633) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:62) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	... 59 common frames omitted'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:31.102+01:00  WARN 25236 --- [RESTAPIServer] [           main] o.h.e.j.e.i.JdbcEnvironmentInitiator     : HHH000342: Could not obtain connection to query metadata'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'java.lang.NullPointerException: Cannot invoke "org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(java.sql.SQLException, String)" because the return value of "org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.sqlExceptionHelper()" is null'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:116) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:276) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:107) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:68) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:130) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:263) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:238) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:215) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.model.relational.Database.<init>(Database.java:45) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:223) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:191) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:170) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1432) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1503) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75) ~[spring-orm-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390) ~[spring-orm-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409) ~[spring-orm-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396) ~[spring-orm-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366) ~[spring-orm-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1833) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1782) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:326) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:324) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.getBean(AbstractApplicationContext.java:1234) ~[spring-context-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:952) ~[spring-context-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:624) ~[spring-context-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at utb.fai.RESTAPIServer.RestapiServerApplication.main(RestapiServerApplication.java:10) ~[!/:0.0.1-SNAPSHOT]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:91) ~[RESTAPIServer-0.0.1-SNAPSHOT.jar:0.0.1-SNAPSHOT]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:53) ~[RESTAPIServer-0.0.1-SNAPSHOT.jar:0.0.1-SNAPSHOT]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.JarLauncher.main(JarLauncher.java:58) ~[RESTAPIServer-0.0.1-SNAPSHOT.jar:0.0.1-SNAPSHOT]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:31.125+01:00 ERROR 25236 --- [RESTAPIServer] [           main] j.LocalContainerEntityManagerFactoryBean : Failed to initialize JPA EntityManagerFactory: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:31.125+01:00  WARN 25236 --- [RESTAPIServer] [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:31.130+01:00  INFO 25236 --- [RESTAPIServer] [           main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:31.145+01:00  INFO 25236 --- [RESTAPIServer] [           main] .s.b.a.l.ConditionEvaluationReportLogger : '
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T08:56:31.164+01:00 ERROR 25236 --- [RESTAPIServer] [           main] o.s.boot.SpringApplication               : Application run failed'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1786) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:326) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:324) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.getBean(AbstractApplicationContext.java:1234) ~[spring-context-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:952) ~[spring-context-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:624) ~[spring-context-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343) ~[spring-boot-3.2.4.jar!/:3.2.4]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at utb.fai.RESTAPIServer.RestapiServerApplication.main(RestapiServerApplication.java:10) ~[!/:0.0.1-SNAPSHOT]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:91) ~[RESTAPIServer-0.0.1-SNAPSHOT.jar:0.0.1-SNAPSHOT]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:53) ~[RESTAPIServer-0.0.1-SNAPSHOT.jar:0.0.1-SNAPSHOT]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.boot.loader.launch.JarLauncher.main(JarLauncher.java:58) ~[RESTAPIServer-0.0.1-SNAPSHOT.jar:0.0.1-SNAPSHOT]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Caused by: org.hibernate.service.spi.ServiceException: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:276) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:238) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:215) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.model.relational.Database.<init>(Database.java:45) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:223) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:191) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:170) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1432) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1503) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75) ~[spring-orm-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390) ~[spring-orm-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409) ~[spring-orm-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396) ~[spring-orm-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366) ~[spring-orm-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1833) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1782) ~[spring-beans-6.1.5.jar!/:6.1.5]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	... 23 common frames omitted'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Caused by: org.hibernate.HibernateException: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.engine.jdbc.dialect.internal.DialectFactoryImpl.determineDialect(DialectFactoryImpl.java:191) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.engine.jdbc.dialect.internal.DialectFactoryImpl.buildDialect(DialectFactoryImpl.java:87) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentWithDefaults(JdbcEnvironmentInitiator.java:143) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:348) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:107) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:68) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:130) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:263) ~[hibernate-core-6.4.4.Final.jar!/:6.4.4.Final]'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '	... 38 common frames omitted'
+[08:56:31][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[08:56:31][ProcessManager][INFO] PID (25236) removed from file
+[08:56:31][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[08:56:56][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[08:56:56][MessageBuffer][INFO] Message buffer created for module with name: module-1
+[08:56:56][RESTTester][INFO] (module-1) Sending a DELETE request on endpoint: http://localhost:8080/users
+[08:56:56][RESTTester][WARNING] (module-1) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:56:56][MessageBuffer][INFO] Message buffer created for module with name: user-create
+[08:56:56][TestSuiteKw][INFO] Test case 'Test vytvoření uživatele' starts executing now
+[08:56:56][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[08:56:56][RESTTester][WARNING] (user-create) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:56:56][NATTContext][INFO] Data has been stored in to the variable 'var-id'. Data value: 
+[08:56:56][MessageBuffer][INFO] Message buffer created for module with name: user-get-created
+[08:56:56][RESTTester][INFO] (user-get-created) Sending a GET request on endpoint: http://localhost:8080/users/
+[08:56:56][RESTTester][WARNING] (user-get-created) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:56:56][AssertJsonKw][WARNING] Assertion failed. Variable 'user-get-created-last-msg' not found!
+[08:56:56][TestSuiteKw][ERROR] Test suite 'Testování vytváření uživatelů' - Test case 'Test vytvoření uživatele' failed
+[08:56:56][MessageBuffer][INFO] Message buffer cleared
+[08:56:56][RESTTester][INFO] (user-get-created) REST tester [user-get-created] terminated
+[08:56:57][TestSuiteKw][INFO] Test case 'Test vytvoření uživatele s neplatným emailem' starts executing now
+[08:56:57][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[08:56:57][RESTTester][WARNING] (user-create) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:56:57][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-create-last-msg' not found!
+[08:56:57][TestSuiteKw][ERROR] Test suite 'Testování vytváření uživatelů' - Test case 'Test vytvoření uživatele s neplatným emailem' failed
+[08:56:57][MessageBuffer][INFO] Message buffer cleared
+[08:56:57][TestSuiteKw][INFO] Test case 'Test vytvoření uživatele s neplatným telefonem' starts executing now
+[08:56:57][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[08:56:57][RESTTester][WARNING] (user-create) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:56:57][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-create-last-msg' not found!
+[08:56:57][TestSuiteKw][ERROR] Test suite 'Testování vytváření uživatelů' - Test case 'Test vytvoření uživatele s neplatným telefonem' failed
+[08:56:58][MessageBuffer][INFO] Message buffer cleared
+[08:56:58][TestSuiteKw][INFO] Test case 'Test vytvoření uživatele s prázdným jménem' starts executing now
+[08:56:58][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[08:56:58][RESTTester][WARNING] (user-create) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:56:58][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-create-last-msg' not found!
+[08:56:58][TestSuiteKw][ERROR] Test suite 'Testování vytváření uživatelů' - Test case 'Test vytvoření uživatele s prázdným jménem' failed
+[08:56:58][MessageBuffer][INFO] Message buffer cleared
+[08:56:59][MessageBuffer][INFO] Message buffer cleared
+[08:56:59][RESTTester][INFO] (user-create) REST tester [user-create] terminated
+[08:56:59][MessageBuffer][INFO] Message buffer created for module with name: search-create
+[08:56:59][MessageBuffer][INFO] Message buffer created for module with name: user-search
+[08:56:59][RESTTester][INFO] (search-create) Sending a POST request on endpoint: http://localhost:8080/users
+[08:56:59][RESTTester][WARNING] (search-create) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:56:59][NATTContext][INFO] Data has been stored in to the variable 'var-search-alice-id'. Data value: 
+[08:56:59][RESTTester][INFO] (search-create) Sending a POST request on endpoint: http://localhost:8080/users
+[08:56:59][RESTTester][WARNING] (search-create) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:56:59][NATTContext][INFO] Data has been stored in to the variable 'var-search-bob-id'. Data value: 
+[08:56:59][TestSuiteKw][INFO] Test case 'Vyhledávání bez filtrů vrátí všechny uživatele' starts executing now
+[08:56:59][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search
+[08:56:59][RESTTester][WARNING] (user-search) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:56:59][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-search-last-msg' not found!
+[08:56:59][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-search-last-msg' not found!
+[08:56:59][TestSuiteKw][ERROR] Test suite 'Testování vyhledávání uživatelů' - Test case 'Vyhledávání bez filtrů vrátí všechny uživatele' failed
+[08:56:59][MessageBuffer][INFO] Message buffer cleared
+[08:57:00][TestSuiteKw][INFO] Test case 'Filtrování podle jména' starts executing now
+[08:57:00][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search?name=alice
+[08:57:00][RESTTester][WARNING] (user-search) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:00][AssertJsonKw][WARNING] Assertion failed. Variable 'user-search-last-msg' not found!
+[08:57:00][TestSuiteKw][ERROR] Test suite 'Testování vyhledávání uživatelů' - Test case 'Filtrování podle jména' failed
+[08:57:00][MessageBuffer][INFO] Message buffer cleared
+[08:57:00][TestSuiteKw][INFO] Test case 'Filtrování podle emailu' starts executing now
+[08:57:00][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search?email=BOB.SEARCH
+[08:57:00][RESTTester][WARNING] (user-search) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:00][AssertJsonKw][WARNING] Assertion failed. Variable 'user-search-last-msg' not found!
+[08:57:00][TestSuiteKw][ERROR] Test suite 'Testování vyhledávání uživatelů' - Test case 'Filtrování podle emailu' failed
+[08:57:00][MessageBuffer][INFO] Message buffer cleared
+[08:57:01][TestSuiteKw][INFO] Test case 'Filtrování podle telefonního čísla' starts executing now
+[08:57:01][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search?phoneNumber=111222
+[08:57:01][RESTTester][WARNING] (user-search) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:01][AssertJsonKw][WARNING] Assertion failed. Variable 'user-search-last-msg' not found!
+[08:57:01][TestSuiteKw][ERROR] Test suite 'Testování vyhledávání uživatelů' - Test case 'Filtrování podle telefonního čísla' failed
+[08:57:01][MessageBuffer][INFO] Message buffer cleared
+[08:57:02][TestSuiteKw][INFO] Test case 'Kombinace vyhledávacích filtrů' starts executing now
+[08:57:02][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search?name=SearchBob&email=bob.search@example.com&phoneNumber=%2B420700333444
+[08:57:02][RESTTester][WARNING] (user-search) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:02][AssertJsonKw][WARNING] Assertion failed. Variable 'user-search-last-msg' not found!
+[08:57:02][TestSuiteKw][ERROR] Test suite 'Testování vyhledávání uživatelů' - Test case 'Kombinace vyhledávacích filtrů' failed
+[08:57:02][MessageBuffer][INFO] Message buffer cleared
+[08:57:02][TestSuiteKw][INFO] Test case 'Vyhledávání bez výsledků' starts executing now
+[08:57:02][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search?name=missing-user
+[08:57:02][RESTTester][WARNING] (user-search) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:02][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-search-last-msg' not found!
+[08:57:02][TestSuiteKw][ERROR] Test suite 'Testování vyhledávání uživatelů' - Test case 'Vyhledávání bez výsledků' failed
+[08:57:03][MessageBuffer][INFO] Message buffer cleared
+[08:57:03][MessageBuffer][INFO] Message buffer cleared
+[08:57:03][RESTTester][INFO] (search-create) REST tester [search-create] terminated
+[08:57:03][RESTTester][INFO] (user-search) REST tester [user-search] terminated
+[08:57:03][MessageBuffer][INFO] Message buffer created for module with name: user-all
+[08:57:03][TestSuiteKw][INFO] Test case 'Test aktualizace uživatele' starts executing now
+[08:57:03][RESTTester][INFO] (user-all) Sending a GET request on endpoint: http://localhost:8080/users
+[08:57:03][RESTTester][WARNING] (user-all) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:03][NATTContext][INFO] Data has been stored in to the variable 'var-user'. Data value: 
+[08:57:03][NATTContext][INFO] Data has been stored in to the variable 'var-id'. Data value: 
+[08:57:03][MessageBuffer][INFO] Message buffer created for module with name: user-edit-success
+[08:57:03][RESTTester][INFO] (user-edit-success) Sending a PUT request on endpoint: http://localhost:8080/users/
+[08:57:03][RESTTester][WARNING] (user-edit-success) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:03][MessageBuffer][INFO] Message buffer created for module with name: user-get-updated
+[08:57:03][RESTTester][INFO] (user-get-updated) Sending a GET request on endpoint: http://localhost:8080/users/
+[08:57:03][RESTTester][WARNING] (user-get-updated) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:03][AssertJsonKw][WARNING] Assertion failed. Variable 'user-get-updated-last-msg' not found!
+[08:57:03][TestSuiteKw][ERROR] Test suite 'Testování aktualizace uživatelů' - Test case 'Test aktualizace uživatele' failed
+[08:57:03][MessageBuffer][INFO] Message buffer cleared
+[08:57:03][RESTTester][INFO] (user-edit-success) REST tester [user-edit-success] terminated
+[08:57:03][RESTTester][INFO] (user-get-updated) REST tester [user-get-updated] terminated
+[08:57:04][TestSuiteKw][INFO] Test case 'Test aktualizace uživatele s neplatnými údaji 1' starts executing now
+[08:57:04][RESTTester][INFO] (user-all) Sending a GET request on endpoint: http://localhost:8080/users
+[08:57:04][RESTTester][WARNING] (user-all) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:04][NATTContext][INFO] Data has been stored in to the variable 'var-user'. Data value: 
+[08:57:04][NATTContext][INFO] Data has been stored in to the variable 'var-id'. Data value: 
+[08:57:04][MessageBuffer][INFO] Message buffer created for module with name: user-edit-invalid-email
+[08:57:04][RESTTester][INFO] (user-edit-invalid-email) Sending a PUT request on endpoint: http://localhost:8080/users/
+[08:57:04][RESTTester][WARNING] (user-edit-invalid-email) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:04][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-edit-invalid-email-last-msg' not found!
+[08:57:04][TestSuiteKw][ERROR] Test suite 'Testování aktualizace uživatelů' - Test case 'Test aktualizace uživatele s neplatnými údaji 1' failed
+[08:57:04][MessageBuffer][INFO] Message buffer cleared
+[08:57:04][RESTTester][INFO] (user-edit-invalid-email) REST tester [user-edit-invalid-email] terminated
+[08:57:05][TestSuiteKw][INFO] Test case 'Test aktualizace uživatele s neplatnými údaji 2' starts executing now
+[08:57:05][RESTTester][INFO] (user-all) Sending a GET request on endpoint: http://localhost:8080/users
+[08:57:05][RESTTester][WARNING] (user-all) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:05][NATTContext][INFO] Data has been stored in to the variable 'var-user'. Data value: 
+[08:57:05][NATTContext][INFO] Data has been stored in to the variable 'var-id'. Data value: 
+[08:57:05][MessageBuffer][INFO] Message buffer created for module with name: user-edit-invalid-name
+[08:57:05][RESTTester][INFO] (user-edit-invalid-name) Sending a PUT request on endpoint: http://localhost:8080/users/
+[08:57:05][RESTTester][WARNING] (user-edit-invalid-name) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:05][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-edit-invalid-name-last-msg' not found!
+[08:57:05][TestSuiteKw][ERROR] Test suite 'Testování aktualizace uživatelů' - Test case 'Test aktualizace uživatele s neplatnými údaji 2' failed
+[08:57:05][MessageBuffer][INFO] Message buffer cleared
+[08:57:05][RESTTester][INFO] (user-edit-invalid-name) REST tester [user-edit-invalid-name] terminated
+[08:57:06][MessageBuffer][INFO] Message buffer cleared
+[08:57:06][RESTTester][INFO] (user-all) REST tester [user-all] terminated
+[08:57:06][MessageBuffer][INFO] Message buffer created for module with name: user-delete-all
+[08:57:06][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[08:57:06][RESTTester][WARNING] (user-create) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:06][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[08:57:06][RESTTester][WARNING] (user-create) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:06][TestSuiteKw][INFO] Test case 'Test odstranění jednoho uživatele' starts executing now
+[08:57:06][RESTTester][INFO] (user-all) Sending a GET request on endpoint: http://localhost:8080/users
+[08:57:06][RESTTester][WARNING] (user-all) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:06][NATTContext][INFO] Data has been stored in to the variable 'var-user'. Data value: 
+[08:57:06][NATTContext][INFO] Data has been stored in to the variable 'var-id'. Data value: 
+[08:57:06][MessageBuffer][INFO] Message buffer created for module with name: user-delete-one
+[08:57:06][RESTTester][INFO] (user-delete-one) Sending a DELETE request on endpoint: http://localhost:8080/users/
+[08:57:06][RESTTester][WARNING] (user-delete-one) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:06][MessageBuffer][INFO] Message buffer created for module with name: user-get-deleted
+[08:57:06][RESTTester][INFO] (user-get-deleted) Sending a GET request on endpoint: http://localhost:8080/users/
+[08:57:06][RESTTester][WARNING] (user-get-deleted) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:06][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-get-deleted-last-msg' not found!
+[08:57:06][TestSuiteKw][ERROR] Test suite 'Testování požadavků pro odstranění' - Test case 'Test odstranění jednoho uživatele' failed
+[08:57:06][MessageBuffer][INFO] Message buffer cleared
+[08:57:06][RESTTester][INFO] (user-delete-one) REST tester [user-delete-one] terminated
+[08:57:06][RESTTester][INFO] (user-get-deleted) REST tester [user-get-deleted] terminated
+[08:57:06][TestSuiteKw][INFO] Test case 'Test odstranění všech uživatelů' starts executing now
+[08:57:06][RESTTester][INFO] (user-delete-all) Sending a DELETE request on endpoint: http://localhost:8080/users
+[08:57:06][RESTTester][WARNING] (user-delete-all) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:06][RESTTester][INFO] (user-all) Sending a GET request on endpoint: http://localhost:8080/users
+[08:57:06][RESTTester][WARNING] (user-all) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+[08:57:06][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-all-last-msg' not found!
+[08:57:06][TestSuiteKw][ERROR] Test suite 'Testování požadavků pro odstranění' - Test case 'Test odstranění všech uživatelů' failed
+[08:57:06][MessageBuffer][INFO] Message buffer cleared
+[08:57:07][MessageBuffer][INFO] Message buffer cleared
+[08:57:07][RESTTester][INFO] (user-delete-all) REST tester [user-delete-all] terminated
+[08:57:07][RESTTester][INFO] (user-all) REST tester [user-all] terminated
+[08:57:07][RESTTester][INFO] (user-create) REST tester [user-create] terminated
+[08:57:07][MessageBuffer][INFO] Message buffer cleared
+[08:57:07][RESTTester][INFO] (module-1) REST tester [module-1] terminated
+[08:57:07][NATTCore][INFO] Test executing finished
+[08:57:07][NATTCore][INFO] Start generating test report
+[08:57:07][TestReportGenerator][INFO] Report saved to file
+[08:57:07][NATTCore][WARNING] Failed test cases: "Test root initialization", "Test suite 'Testování vyhledávání uživatelů' initialization", "Test suite 'Testování požadavků pro odstranění' initialization", "Test vytvoření uživatele", "Test vytvoření uživatele s neplatným emailem", "Test vytvoření uživatele s neplatným telefonem", "Test vytvoření uživatele s prázdným jménem", "Vyhledávání bez filtrů vrátí všechny uživatele", "Filtrování podle jména", "Filtrování podle emailu", "Filtrování podle telefonního čísla", "Kombinace vyhledávacích filtrů", "Vyhledávání bez výsledků", "Test aktualizace uživatele", "Test aktualizace uživatele s neplatnými údaji 1", "Test aktualizace uživatele s neplatnými údaji 2", "Test odstranění jednoho uživatele", "Test odstranění všech uživatelů"
+[08:57:07][NATTCore][INFO] Final score: 0,000000
+[08:57:07][NATTCore][ERROR] Testing done. Leaving status: FAILED

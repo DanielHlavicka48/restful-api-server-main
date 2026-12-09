@@ -1,0 +1,215 @@
+[09:15:46][PluginLoader][WARNING] Plugins directory not found.
+[09:15:46][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/restful-api-server-config/-/raw/main/test-config-6.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[09:15:46][NATTCore][INFO] Working directory path: G:\site\hotovo\restful-api-server-reseni\restful-api-server-main
+[09:15:46][NATTCore][INFO] Start loading of the configuration file ...
+[09:15:47][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/restful-api-server-config/-/raw/main/test-config-6.yaml?ref_type=heads)
+[09:15:47][NATTCore][INFO] Configuration loading done
+[09:15:47][NATTCore][INFO] Start building test structure according to the configuration ...
+[09:15:47][NATTCore][INFO] Test structure ...
+[09:15:47][NATTCore][INFO] Test structure building done
+[09:15:47][NATTCore][INFO] Start test executing ...
+[09:15:47][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[09:15:47][NATTCore][INFO] Starts execution on the root keyword  ...
+[09:15:47][MessageBuffer][INFO] Message buffer created for module with name: default
+[09:15:47][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar build/libs/RESTAPIServer-0.0.1-SNAPSHOT.jar
+[09:15:47][ProcessManager][INFO] New PID (8028) added to file
+[09:15:47][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 30000 ms
+[09:15:48][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[09:15:48][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '  .   ____          _            __ _ _'
+[09:15:48][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \'
+[09:15:48][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \'
+[09:15:48][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' \\/  ___)| |_)| | | | | || (_| |  ) ) ) )'
+[09:15:48][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '  '  |____| .__|_| |_|_| |_\__, | / / / /'
+[09:15:48][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' =========|_|==============|___/=/_/_/_/'
+[09:15:48][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ' :: Spring Boot ::                (v3.2.4)'
+[09:15:48][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: ''
+[09:15:48][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:48.678+01:00  INFO 8028 --- [RESTAPIServer] [           main] u.f.R.RestapiServerApplication           : Starting RestapiServerApplication v0.0.1-SNAPSHOT using Java 17.0.21.1 with PID 8028 (G:\site\hotovo\restful-api-server-reseni\restful-api-server-main\build\libs\RESTAPIServer-0.0.1-SNAPSHOT.jar started by Daniel Hlavi�ka in G:\site\hotovo\restful-api-server-reseni\restful-api-server-main)'
+[09:15:48][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:48.690+01:00  INFO 8028 --- [RESTAPIServer] [           main] u.f.R.RestapiServerApplication           : No active profile set, falling back to 1 default profile: "default"'
+[09:15:49][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:49.460+01:00  INFO 8028 --- [RESTAPIServer] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.'
+[09:15:49][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:49.526+01:00  INFO 8028 --- [RESTAPIServer] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 51 ms. Found 1 JPA repository interface.'
+[09:15:50][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:50.193+01:00  INFO 8028 --- [RESTAPIServer] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)'
+[09:15:50][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:50.208+01:00  INFO 8028 --- [RESTAPIServer] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]'
+[09:15:50][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:50.208+01:00  INFO 8028 --- [RESTAPIServer] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]'
+[09:15:50][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:50.328+01:00  INFO 8028 --- [RESTAPIServer] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext'
+[09:15:50][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:50.331+01:00  INFO 8028 --- [RESTAPIServer] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1564 ms'
+[09:15:50][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:50.498+01:00  INFO 8028 --- [RESTAPIServer] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]'
+[09:15:50][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:50.567+01:00  INFO 8028 --- [RESTAPIServer] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final'
+[09:15:50][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:50.609+01:00  INFO 8028 --- [RESTAPIServer] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled'
+[09:15:50][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:50.865+01:00  INFO 8028 --- [RESTAPIServer] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer'
+[09:15:50][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:50.897+01:00  INFO 8028 --- [RESTAPIServer] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...'
+[09:15:52][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:52.487+01:00  INFO 8028 --- [RESTAPIServer] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@d969452'
+[09:15:52][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:52.487+01:00  INFO 8028 --- [RESTAPIServer] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.'
+[09:15:53][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:53.490+01:00  INFO 8028 --- [RESTAPIServer] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)'
+[09:15:53][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:53.927+01:00  INFO 8028 --- [RESTAPIServer] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default''
+[09:15:54][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:54.565+01:00  INFO 8028 --- [RESTAPIServer] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '''
+[09:15:54][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:54.588+01:00  INFO 8028 --- [RESTAPIServer] [           main] u.f.R.RestapiServerApplication           : Started RestapiServerApplication in 6.439 seconds (process running for 6.969)'
+[09:15:54][WaitUntilKw][INFO] Action triggered from module 'default'
+[09:15:54][NATTContext][INFO] Data has been stored in to the variable 'default-action-msg'. Data value: 2026-12-09T09:15:54.588+01:00  INFO 8028 --- [RESTAPIServer] [           main] u.f.R.RestapiServerApplication           : Started RestapiServerApplication in 6.439 seconds (process running for 6.969)
+[09:15:54][WaitUntilKw][INFO] Action was invoked. Elapsed time: 6989 ms
+[09:15:54][MessageBuffer][INFO] Message buffer created for module with name: module-1
+[09:15:54][RESTTester][INFO] (module-1) Sending a DELETE request on endpoint: http://localhost:8080/users
+[09:15:54][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:54.771+01:00  INFO 8028 --- [RESTAPIServer] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet''
+[09:15:54][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:54.771+01:00  INFO 8028 --- [RESTAPIServer] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet''
+[09:15:54][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '2026-12-09T09:15:54.771+01:00  INFO 8028 --- [RESTAPIServer] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms'
+[09:15:55][MessageBuffer][INFO] Message added to buffer [ Mod: module-1 | Tag: http://localhost:8080/users ] Content: '[]'
+[09:15:55][MessageBuffer][INFO] Message buffer created for module with name: user-create
+[09:15:55][TestSuiteKw][INFO] Test case 'Test vytvoření uživatele' starts executing now
+[09:15:55][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[09:15:56][MessageBuffer][INFO] Message added to buffer [ Mod: user-create | Tag: http://localhost:8080/users ] Content: '{"id":1,"name":"User1","email":"test@email.com","phoneNumber":"+420666555444"}'
+[09:15:56][NATTContext][INFO] Data has been stored in to the variable 'var-id'. Data value: 1
+[09:15:56][MessageBuffer][INFO] Message buffer created for module with name: user-get-created
+[09:15:56][RESTTester][INFO] (user-get-created) Sending a GET request on endpoint: http://localhost:8080/users/1
+[09:15:57][MessageBuffer][INFO] Message added to buffer [ Mod: user-get-created | Tag: http://localhost:8080/users/1 ] Content: '{"id":1,"name":"User1","email":"test@email.com","phoneNumber":"+420666555444"}'
+[09:15:57][TestSuiteKw][INFO] Test suite 'Testování vytváření uživatelů' - Test case 'Test vytvoření uživatele' passed
+[09:15:57][MessageBuffer][INFO] Message buffer cleared
+[09:15:57][RESTTester][INFO] (user-get-created) REST tester [user-get-created] terminated
+[09:15:58][TestSuiteKw][INFO] Test case 'Test vytvoření uživatele s neplatným emailem' starts executing now
+[09:15:58][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[09:15:58][RESTTester][WARNING] (user-create) HTTP request returned an error status: 400
+[09:15:58][MessageBuffer][INFO] Message added to buffer [ Mod: user-create | Tag: http://localhost:8080/users ] Content: 'ERROR: 400'
+[09:15:58][TestSuiteKw][INFO] Test suite 'Testování vytváření uživatelů' - Test case 'Test vytvoření uživatele s neplatným emailem' passed
+[09:15:58][MessageBuffer][INFO] Message buffer cleared
+[09:15:58][TestSuiteKw][INFO] Test case 'Test vytvoření uživatele s neplatným telefonem' starts executing now
+[09:15:58][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[09:15:58][RESTTester][WARNING] (user-create) HTTP request returned an error status: 400
+[09:15:58][MessageBuffer][INFO] Message added to buffer [ Mod: user-create | Tag: http://localhost:8080/users ] Content: 'ERROR: 400'
+[09:15:58][TestSuiteKw][INFO] Test suite 'Testování vytváření uživatelů' - Test case 'Test vytvoření uživatele s neplatným telefonem' passed
+[09:15:58][MessageBuffer][INFO] Message buffer cleared
+[09:15:59][TestSuiteKw][INFO] Test case 'Test vytvoření uživatele s prázdným jménem' starts executing now
+[09:15:59][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[09:15:59][RESTTester][WARNING] (user-create) HTTP request returned an error status: 400
+[09:15:59][MessageBuffer][INFO] Message added to buffer [ Mod: user-create | Tag: http://localhost:8080/users ] Content: 'ERROR: 400'
+[09:15:59][TestSuiteKw][INFO] Test suite 'Testování vytváření uživatelů' - Test case 'Test vytvoření uživatele s prázdným jménem' passed
+[09:15:59][MessageBuffer][INFO] Message buffer cleared
+[09:16:00][MessageBuffer][INFO] Message buffer cleared
+[09:16:00][RESTTester][INFO] (user-create) REST tester [user-create] terminated
+[09:16:00][MessageBuffer][INFO] Message buffer created for module with name: search-create
+[09:16:00][MessageBuffer][INFO] Message buffer created for module with name: user-search
+[09:16:00][RESTTester][INFO] (search-create) Sending a POST request on endpoint: http://localhost:8080/users
+[09:16:00][MessageBuffer][INFO] Message added to buffer [ Mod: search-create | Tag: http://localhost:8080/users ] Content: '{"id":2,"name":"SearchAlice","email":"alice.search@example.com","phoneNumber":"+420700111222"}'
+[09:16:00][NATTContext][INFO] Data has been stored in to the variable 'var-search-alice-id'. Data value: 2
+[09:16:00][RESTTester][INFO] (search-create) Sending a POST request on endpoint: http://localhost:8080/users
+[09:16:01][MessageBuffer][INFO] Message added to buffer [ Mod: search-create | Tag: http://localhost:8080/users ] Content: '{"id":3,"name":"SearchBob","email":"bob.search@example.com","phoneNumber":"+420700333444"}'
+[09:16:01][NATTContext][INFO] Data has been stored in to the variable 'var-search-bob-id'. Data value: 3
+[09:16:01][TestSuiteKw][INFO] Test case 'Vyhledávání bez filtrů vrátí všechny uživatele' starts executing now
+[09:16:01][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search
+[09:16:02][MessageBuffer][INFO] Message added to buffer [ Mod: user-search | Tag: http://localhost:8080/users/search ] Content: '[{"id":1,"name":"User1","email":"test@email.com","phoneNumber":"+420666555444"},{"id":2,"name":"SearchAlice","email":"alice.search@example.com","phoneNumber":"+420700111222"},{"id":3,"name":"SearchBob","email":"bob.search@example.com","phoneNumber":"+420700333444"}]'
+[09:16:02][TestSuiteKw][INFO] Test suite 'Testování vyhledávání uživatelů' - Test case 'Vyhledávání bez filtrů vrátí všechny uživatele' passed
+[09:16:02][MessageBuffer][INFO] Message buffer cleared
+[09:16:02][TestSuiteKw][INFO] Test case 'Filtrování podle jména' starts executing now
+[09:16:02][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search?name=alice
+[09:16:03][MessageBuffer][INFO] Message added to buffer [ Mod: user-search | Tag: http://localhost:8080/users/search ] Content: '[{"id":2,"name":"SearchAlice","email":"alice.search@example.com","phoneNumber":"+420700111222"}]'
+[09:16:03][TestSuiteKw][INFO] Test suite 'Testování vyhledávání uživatelů' - Test case 'Filtrování podle jména' passed
+[09:16:03][MessageBuffer][INFO] Message buffer cleared
+[09:16:04][TestSuiteKw][INFO] Test case 'Filtrování podle emailu' starts executing now
+[09:16:04][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search?email=BOB.SEARCH
+[09:16:05][MessageBuffer][INFO] Message added to buffer [ Mod: user-search | Tag: http://localhost:8080/users/search ] Content: '[{"id":3,"name":"SearchBob","email":"bob.search@example.com","phoneNumber":"+420700333444"}]'
+[09:16:05][TestSuiteKw][INFO] Test suite 'Testování vyhledávání uživatelů' - Test case 'Filtrování podle emailu' passed
+[09:16:05][MessageBuffer][INFO] Message buffer cleared
+[09:16:06][TestSuiteKw][INFO] Test case 'Filtrování podle telefonního čísla' starts executing now
+[09:16:06][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search?phoneNumber=111222
+[09:16:06][MessageBuffer][INFO] Message added to buffer [ Mod: user-search | Tag: http://localhost:8080/users/search ] Content: '[{"id":2,"name":"SearchAlice","email":"alice.search@example.com","phoneNumber":"+420700111222"}]'
+[09:16:06][TestSuiteKw][INFO] Test suite 'Testování vyhledávání uživatelů' - Test case 'Filtrování podle telefonního čísla' passed
+[09:16:07][MessageBuffer][INFO] Message buffer cleared
+[09:16:07][TestSuiteKw][INFO] Test case 'Kombinace vyhledávacích filtrů' starts executing now
+[09:16:07][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search?name=SearchBob&email=bob.search@example.com&phoneNumber=%2B420700333444
+[09:16:08][MessageBuffer][INFO] Message added to buffer [ Mod: user-search | Tag: http://localhost:8080/users/search ] Content: '[{"id":3,"name":"SearchBob","email":"bob.search@example.com","phoneNumber":"+420700333444"}]'
+[09:16:08][TestSuiteKw][INFO] Test suite 'Testování vyhledávání uživatelů' - Test case 'Kombinace vyhledávacích filtrů' passed
+[09:16:08][MessageBuffer][INFO] Message buffer cleared
+[09:16:09][TestSuiteKw][INFO] Test case 'Vyhledávání bez výsledků' starts executing now
+[09:16:09][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search?name=missing-user
+[09:16:10][MessageBuffer][INFO] Message added to buffer [ Mod: user-search | Tag: http://localhost:8080/users/search ] Content: '[]'
+[09:16:10][TestSuiteKw][INFO] Test suite 'Testování vyhledávání uživatelů' - Test case 'Vyhledávání bez výsledků' passed
+[09:16:10][MessageBuffer][INFO] Message buffer cleared
+[09:16:11][MessageBuffer][INFO] Message buffer cleared
+[09:16:11][RESTTester][INFO] (search-create) REST tester [search-create] terminated
+[09:16:11][RESTTester][INFO] (user-search) REST tester [user-search] terminated
+[09:16:11][MessageBuffer][INFO] Message buffer created for module with name: user-all
+[09:16:11][TestSuiteKw][INFO] Test case 'Test aktualizace uživatele' starts executing now
+[09:16:11][RESTTester][INFO] (user-all) Sending a GET request on endpoint: http://localhost:8080/users
+[09:16:11][MessageBuffer][INFO] Message added to buffer [ Mod: user-all | Tag: http://localhost:8080/users ] Content: '[{"id":1,"name":"User1","email":"test@email.com","phoneNumber":"+420666555444"},{"id":2,"name":"SearchAlice","email":"alice.search@example.com","phoneNumber":"+420700111222"},{"id":3,"name":"SearchBob","email":"bob.search@example.com","phoneNumber":"+420700333444"}]'
+[09:16:11][NATTContext][INFO] Data has been stored in to the variable 'var-user'. Data value: {"id":1,"name":"User1","email":"test@email.com","phoneNumber":"+420666555444"}
+[09:16:11][NATTContext][INFO] Data has been stored in to the variable 'var-id'. Data value: 1
+[09:16:11][MessageBuffer][INFO] Message buffer created for module with name: user-edit-success
+[09:16:11][RESTTester][INFO] (user-edit-success) Sending a PUT request on endpoint: http://localhost:8080/users/1
+[09:16:13][MessageBuffer][INFO] Message added to buffer [ Mod: user-edit-success | Tag: http://localhost:8080/users/1 ] Content: '{"id":1,"name":"updated","email":"updated@email.com","phoneNumber":"+420777666444"}'
+[09:16:13][MessageBuffer][INFO] Message buffer created for module with name: user-get-updated
+[09:16:13][RESTTester][INFO] (user-get-updated) Sending a GET request on endpoint: http://localhost:8080/users/1
+[09:16:14][MessageBuffer][INFO] Message added to buffer [ Mod: user-get-updated | Tag: http://localhost:8080/users/1 ] Content: '{"id":1,"name":"updated","email":"updated@email.com","phoneNumber":"+420777666444"}'
+[09:16:14][TestSuiteKw][INFO] Test suite 'Testování aktualizace uživatelů' - Test case 'Test aktualizace uživatele' passed
+[09:16:14][MessageBuffer][INFO] Message buffer cleared
+[09:16:14][RESTTester][INFO] (user-edit-success) REST tester [user-edit-success] terminated
+[09:16:14][RESTTester][INFO] (user-get-updated) REST tester [user-get-updated] terminated
+[09:16:14][TestSuiteKw][INFO] Test case 'Test aktualizace uživatele s neplatnými údaji 1' starts executing now
+[09:16:14][RESTTester][INFO] (user-all) Sending a GET request on endpoint: http://localhost:8080/users
+[09:16:15][MessageBuffer][INFO] Message added to buffer [ Mod: user-all | Tag: http://localhost:8080/users ] Content: '[{"id":1,"name":"updated","email":"updated@email.com","phoneNumber":"+420777666444"},{"id":2,"name":"SearchAlice","email":"alice.search@example.com","phoneNumber":"+420700111222"},{"id":3,"name":"SearchBob","email":"bob.search@example.com","phoneNumber":"+420700333444"}]'
+[09:16:15][NATTContext][INFO] Data has been stored in to the variable 'var-user'. Data value: {"id":1,"name":"updated","email":"updated@email.com","phoneNumber":"+420777666444"}
+[09:16:15][NATTContext][INFO] Data has been stored in to the variable 'var-id'. Data value: 1
+[09:16:15][MessageBuffer][INFO] Message buffer created for module with name: user-edit-invalid-email
+[09:16:15][RESTTester][INFO] (user-edit-invalid-email) Sending a PUT request on endpoint: http://localhost:8080/users/1
+[09:16:16][RESTTester][WARNING] (user-edit-invalid-email) HTTP request returned an error status: 400
+[09:16:16][MessageBuffer][INFO] Message added to buffer [ Mod: user-edit-invalid-email | Tag: http://localhost:8080/users/1 ] Content: 'ERROR: 400'
+[09:16:16][TestSuiteKw][INFO] Test suite 'Testování aktualizace uživatelů' - Test case 'Test aktualizace uživatele s neplatnými údaji 1' passed
+[09:16:16][MessageBuffer][INFO] Message buffer cleared
+[09:16:16][RESTTester][INFO] (user-edit-invalid-email) REST tester [user-edit-invalid-email] terminated
+[09:16:17][TestSuiteKw][INFO] Test case 'Test aktualizace uživatele s neplatnými údaji 2' starts executing now
+[09:16:17][RESTTester][INFO] (user-all) Sending a GET request on endpoint: http://localhost:8080/users
+[09:16:18][MessageBuffer][INFO] Message added to buffer [ Mod: user-all | Tag: http://localhost:8080/users ] Content: '[{"id":1,"name":"updated","email":"updated@email.com","phoneNumber":"+420777666444"},{"id":2,"name":"SearchAlice","email":"alice.search@example.com","phoneNumber":"+420700111222"},{"id":3,"name":"SearchBob","email":"bob.search@example.com","phoneNumber":"+420700333444"}]'
+[09:16:18][NATTContext][INFO] Data has been stored in to the variable 'var-user'. Data value: {"id":1,"name":"updated","email":"updated@email.com","phoneNumber":"+420777666444"}
+[09:16:18][NATTContext][INFO] Data has been stored in to the variable 'var-id'. Data value: 1
+[09:16:18][MessageBuffer][INFO] Message buffer created for module with name: user-edit-invalid-name
+[09:16:18][RESTTester][INFO] (user-edit-invalid-name) Sending a PUT request on endpoint: http://localhost:8080/users/1
+[09:16:19][RESTTester][WARNING] (user-edit-invalid-name) HTTP request returned an error status: 400
+[09:16:19][MessageBuffer][INFO] Message added to buffer [ Mod: user-edit-invalid-name | Tag: http://localhost:8080/users/1 ] Content: 'ERROR: 400'
+[09:16:19][TestSuiteKw][INFO] Test suite 'Testování aktualizace uživatelů' - Test case 'Test aktualizace uživatele s neplatnými údaji 2' passed
+[09:16:19][MessageBuffer][INFO] Message buffer cleared
+[09:16:19][RESTTester][INFO] (user-edit-invalid-name) REST tester [user-edit-invalid-name] terminated
+[09:16:20][MessageBuffer][INFO] Message buffer cleared
+[09:16:20][RESTTester][INFO] (user-all) REST tester [user-all] terminated
+[09:16:20][MessageBuffer][INFO] Message buffer created for module with name: user-delete-all
+[09:16:20][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[09:16:20][MessageBuffer][INFO] Message added to buffer [ Mod: user-create | Tag: http://localhost:8080/users ] Content: '{"id":4,"name":"TestUser1","email":"test1@email.com","phoneNumber":"+420777666555"}'
+[09:16:20][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[09:16:21][MessageBuffer][INFO] Message added to buffer [ Mod: user-create | Tag: http://localhost:8080/users ] Content: '{"id":5,"name":"TestUser2","email":"test2@email.com","phoneNumber":"+420777666555"}'
+[09:16:21][TestSuiteKw][INFO] Test case 'Test odstranění jednoho uživatele' starts executing now
+[09:16:21][RESTTester][INFO] (user-all) Sending a GET request on endpoint: http://localhost:8080/users
+[09:16:22][MessageBuffer][INFO] Message added to buffer [ Mod: user-all | Tag: http://localhost:8080/users ] Content: '[{"id":1,"name":"updated","email":"updated@email.com","phoneNumber":"+420777666444"},{"id":2,"name":"SearchAlice","email":"alice.search@example.com","phoneNumber":"+420700111222"},{"id":3,"name":"SearchBob","email":"bob.search@example.com","phoneNumber":"+420700333444"},{"id":4,"name":"TestUser1","email":"test1@email.com","phoneNumber":"+420777666555"},{"id":5,"name":"TestUser2","email":"test2@email.com","phoneNumber":"+420777666555"}]'
+[09:16:22][NATTContext][INFO] Data has been stored in to the variable 'var-user'. Data value: {"id":1,"name":"updated","email":"updated@email.com","phoneNumber":"+420777666444"}
+[09:16:22][NATTContext][INFO] Data has been stored in to the variable 'var-id'. Data value: 1
+[09:16:22][MessageBuffer][INFO] Message buffer created for module with name: user-delete-one
+[09:16:22][RESTTester][INFO] (user-delete-one) Sending a DELETE request on endpoint: http://localhost:8080/users/1
+[09:16:23][MessageBuffer][INFO] Message added to buffer [ Mod: user-delete-one | Tag: http://localhost:8080/users/1 ] Content: '{"id":1,"name":"updated","email":"updated@email.com","phoneNumber":"+420777666444"}'
+[09:16:23][MessageBuffer][INFO] Message buffer created for module with name: user-get-deleted
+[09:16:23][RESTTester][INFO] (user-get-deleted) Sending a GET request on endpoint: http://localhost:8080/users/1
+[09:16:24][RESTTester][WARNING] (user-get-deleted) HTTP request returned an error status: 404
+[09:16:24][MessageBuffer][INFO] Message added to buffer [ Mod: user-get-deleted | Tag: http://localhost:8080/users/1 ] Content: 'ERROR: 404'
+[09:16:24][TestSuiteKw][INFO] Test suite 'Testování požadavků pro odstranění' - Test case 'Test odstranění jednoho uživatele' passed
+[09:16:24][MessageBuffer][INFO] Message buffer cleared
+[09:16:24][RESTTester][INFO] (user-delete-one) REST tester [user-delete-one] terminated
+[09:16:24][RESTTester][INFO] (user-get-deleted) REST tester [user-get-deleted] terminated
+[09:16:25][TestSuiteKw][INFO] Test case 'Test odstranění všech uživatelů' starts executing now
+[09:16:25][RESTTester][INFO] (user-delete-all) Sending a DELETE request on endpoint: http://localhost:8080/users
+[09:16:25][MessageBuffer][INFO] Message added to buffer [ Mod: user-delete-all | Tag: http://localhost:8080/users ] Content: '[]'
+[09:16:25][RESTTester][INFO] (user-all) Sending a GET request on endpoint: http://localhost:8080/users
+[09:16:26][MessageBuffer][INFO] Message added to buffer [ Mod: user-all | Tag: http://localhost:8080/users ] Content: '[]'
+[09:16:26][TestSuiteKw][INFO] Test suite 'Testování požadavků pro odstranění' - Test case 'Test odstranění všech uživatelů' passed
+[09:16:26][MessageBuffer][INFO] Message buffer cleared
+[09:16:27][MessageBuffer][INFO] Message buffer cleared
+[09:16:27][RESTTester][INFO] (user-delete-all) REST tester [user-delete-all] terminated
+[09:16:27][RESTTester][INFO] (user-all) REST tester [user-all] terminated
+[09:16:27][RESTTester][INFO] (user-create) REST tester [user-create] terminated
+[09:16:27][MessageBuffer][INFO] Message buffer cleared
+[09:16:27][ExternalProgramRunner][INFO] (default) Termiting external application
+[09:16:27][ProcessManager][INFO] PID (8028) removed from file
+[09:16:27][RESTTester][INFO] (module-1) REST tester [module-1] terminated
+[09:16:27][NATTCore][INFO] Test executing finished
+[09:16:27][NATTCore][INFO] Start generating test report
+[09:16:27][ProcessManager][INFO] PID (8028) removed from file
+[09:16:27][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[09:16:27][TestReportGenerator][INFO] Report saved to file
+[09:16:27][NATTCore][INFO] All test cases passed.
+[09:16:27][NATTCore][INFO] Final score: 9,000000
+[09:16:27][NATTCore][INFO] Testing done. Leaving status: PASSED
